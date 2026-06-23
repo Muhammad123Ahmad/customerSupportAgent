@@ -1,0 +1,168 @@
+/* Mock Client Storefront CSS */
+
+.landing-container {
+  min-height: 100vh;
+  background-color: var(--bg-deep);
+  background-image: 
+    radial-gradient(at 0% 0%, rgba(124, 77, 255, 0.05) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(0, 229, 255, 0.05) 0px, transparent 50%);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Demo Header Switcher Bar */
+.demo-switcher-bar {
+  background: var(--bg-surface);
+  border-bottom: 1px solid var(--border-light);
+  padding: 8px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+  z-index: 10;
+}
+
+.demo-mode-tag {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--accent-secondary);
+  font-weight: 600;
+}
+
+.demo-mode-tag span {
+  width: 8px;
+  height: 8px;
+  background: var(--accent-secondary);
+  border-radius: 50%;
+  animation: pulseCyanGlow 1.5s infinite;
+}
+
+.demo-links {
+  display: flex;
+  gap: 16px;
+}
+
+.demo-link {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: var(--trans-fast);
+}
+
+.demo-link:hover {
+  color: white;
+}
+
+.demo-link.highlight {
+  color: var(--accent-primary);
+  font-weight: 600;
+}
+
+/* Client Header Navigation */
+.client-header {
+  padding: 20px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.client-logo {
+  font-size: 1.5rem;
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  font-family: 'Outfit', sans-serif;
+  color: white;
+}
+
+.client-nav {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+.client-nav a {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  transition: var(--trans-fast);
+  font-size: 0.95rem;
+}
+
+.client-nav a:hover {
+  color: white;
+}
+
+/* Hero Section */
+.client-hero {
+  flex: 1;
+  padding: 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 24px;
+}
+
+.client-hero-tag {
+  color: var(--accent-secondary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.client-hero h1 {
+  font-size: 4rem;
+  font-weight: 800;
+  line-height: 1.1;
+  max-width: 700px;
+}
+
+.client-hero p {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  max-width: 550px;
+  line-height: 1.6;
+}
+
+.client-hero-buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+/* Instructions card */
+.demo-instruction-card {
+  margin-top: 60px;
+  padding: 30px;
+  max-width: 800px;
+  border-left: 4px solid var(--accent-primary);
+}
+
+.demo-instruction-card h3 {
+  margin-bottom: 12px;
+}
+
+.demo-instruction-card ol {
+  padding-left: 20px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.demo-instruction-card li {
+  margin-bottom: 8px;
+}
+
+@media (max-width: 768px) {
+  .client-header {
+    padding: 20px 40px;
+  }
+  .client-hero {
+    padding: 40px;
+  }
+  .client-hero h1 {
+    font-size: 2.5rem;
+  }
+}
